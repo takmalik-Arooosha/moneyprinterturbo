@@ -9,6 +9,7 @@ Start with the project README for setup and basic usage: [简体中文](../READM
 - [Docker configuration](docker-config-note.md)
 - [诊断日志 / Diagnostic logging (简体中文)](diagnostic-logging.md)
 - [Editable local video projects](video-projects.md)
+- [JARVIS video studio](jarvis-studio.md): an AI production team run from Claude Code
 - [API artifact metadata](artifact-metadata.md)
 
 ## Contribute
